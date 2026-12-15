@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html"><img src="img/logo.jpg" alt="logo" width="50"> PUMA CAFÉ</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Especialidades
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Café de especialidad</a></li>
+                                <li><a class="dropdown-item" href="#">Métodos filtrados</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="contactos.html">Reservas y pedidos</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="tienda.html" class="nav-link " aria="true">Tienda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contactos.html" class="nav-link " aria="true">Contactos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="blog.html" class="nav-link " aria="true">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="noticias.html" class="nav-link " aria="true">Noticias</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Buscar café" aria-label="Search" />
+                        <button class="btn btn-outline-success" type="submit">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <div class="text-center mt-5 mb-4">
+        <h1 class="fw-bold text-uppercase ">Nuestros Productos</h1>
+        <p>Explora nuestra selección de cafés de especialidad y accesorios de preparación</p>
+
+        <button type="button" class="btn  btn-outline-dark mt-3" data-bs-toggle="popover"
+            data-bs-title="Política de Tueste y Envío"
+            data-bs-content="Tostamos cada semana y realizamos envíos a todo el país con empaque con válvula desgasificadora"><i
+                class="fa-sharp fa-regular fa-truck"></i> Información
+            del Envío</button>
+    </div>
+    
+        <div class="container my-5 flex-grow-1">
+
+            <h4 class="fw-bold mb-4">Categoría Café de Origen</h4>
+
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="img/tienda1.jpg" class="img-fluid object-fit-cover w-100 " alt="Café Cusco Quillabamba 250g">
+                        </div>
+                        <div class="card-body text-center px-4 pt-3 pb-2">
+                            <h6 class="card-title fw-bold mb-2">Café Cusco Quillabamba 250g</h6>
+                            <p class="card-text text-muted small">Notas catadas a chocolate oscuro, frutos secos y
+                                acidez brillante.</p>
+                        </div>
+                        <div
+                            class="card-footer bg-white border-0 d-flex justify-content-between align-items-center px-4 pb-3 pt-2">
+                            <span class="fw-bold text-success">S/ 32.00</span>
+                            <div class="btn-group btn-group-sm" role="group">
+                                
+                                <button type="button" class="btn btn-outline-secondary text-dark bg-white"
+                                    data-bs-toggle="modal" data-bs-target="#modalCusco">
+                                    Ficha
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="img/tienda2.avif" class="img-fluid object-fit-cover w-100" alt="Café Cajamarca Jaén 250g">
+                        </div>
+                        <div class="card-body text-center px-4 pt-3 pb-2">
+                            <h6 class="card-title fw-bold mb-2">Café Cajamarca Jaén 250g</h6>
+                            <p class="card-text text-muted small">Aroma floral intenso, notas dulces a miel de panela y
+                                mandarina.</p>
+                        </div>
+                        <div
+                            class="card-footer bg-white border-0 d-flex justify-content-between align-items-center px-4 pb-3 pt-2">
+                            <span class="fw-bold text-success">S/ 35.00</span>
+                            <div class="btn-group btn-group-sm" role="group">
+                                
+                                <button type="button" class="btn btn-outline-secondary text-dark bg-white"
+                                    data-bs-toggle="modal" data-bs-target="#modalCajamarca">
+                                    Ficha
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="img/tienda3.jpg" class="img-fluid object-fit-cover w-100" alt="Café Villa Rica Reserva 250g">
+                        </div>
+                        <div class="card-body text-center px-4 pt-3 pb-2">
+                            <h6 class="card-title fw-bold mb-2">Café Villa Rica Reserva 250g</h6>
+                            <p class="card-text text-muted small">Cuerpo denso, balance perfecto con matices a vainilla
+                                y frutos rojos.</p>
+                        </div>
+                        <div
+                            class="card-footer bg-white border-0 d-flex justify-content-between align-items-center px-4 pb-3 pt-2">
+                            <span class="fw-bold text-success">S/ 38.00</span>
+                            <div class="btn-group btn-group-sm" role="group">
+                                
+                                <button type="button" class="btn btn-outline-secondary text-dark bg-white"
+                                    data-bs-toggle="modal" data-bs-target="#modalVillaRica">
+                                    Ficha
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="modal fade" id="modalCusco" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title fw-bold">Ficha Técnica: Café Cusco Quillabamba</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Cerrar"></button>
+                        </div>
+                        <div class="modal-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item"><strong>Origen:</strong> La Convención, Cusco</li>
+                                <li class="list-group-item"><strong>Altitud:</strong> 1,800 m.s.n.m.</li>
+                                <li class="list-group-item"><strong>Proceso:</strong> Lavado</li>
+                                <li class="list-group-item"><strong>Tueste:</strong> Medio</li>
+                                <li class="list-group-item"><strong>Notas:</strong> Chocolate oscuro, frutos secos y
+                                    acidez brillante.</li>
+                            </ul>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary btn-sm"
+                                data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="modalCajamarca" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title fw-bold">Ficha Técnica: Café Cajamarca Jaén</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Cerrar"></button>
+                        </div>
+                        <div class="modal-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item"><strong>Origen:</strong> Jaén, Cajamarca</li>
+                                <li class="list-group-item"><strong>Altitud:</strong> 1,950 m.s.n.m.</li>
+                                <li class="list-group-item"><strong>Proceso:</strong> Honey / Lavado</li>
+                                <li class="list-group-item"><strong>Tueste:</strong> Medio claro</li>
+                                <li class="list-group-item"><strong>Notas:</strong> Aroma floral intenso, miel de panela
+                                    y mandarina.</li>
+                            </ul>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary btn-sm"
+                                data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="modalVillaRica" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title fw-bold">Ficha Técnica: Café Villa Rica Reserva</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Cerrar"></button>
+                        </div>
+                        <div class="modal-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item"><strong>Origen:</strong> Villa Rica, Oxapampa</li>
+                                <li class="list-group-item"><strong>Altitud:</strong> 1,700 m.s.n.m.</li>
+                                <li class="list-group-item"><strong>Proceso:</strong> Natural</li>
+                                <li class="list-group-item"><strong>Tueste:</strong> Medio</li>
+                                <li class="list-group-item"><strong>Notas:</strong> Cuerpo denso, vainilla y frutos
+                                    rojos.</li>
+                            </ul>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary btn-sm"
+                                data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <div class="container">
+            <small class="text-light">Puma Cafe — Pasión por el buen café</small>
+        </div>
+    </footer>
+
+</body>
+<script>
+    const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+    const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+</script>
+
+</html>
